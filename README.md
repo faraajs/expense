@@ -1,9 +1,19 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/expense-dark.webp">
+  <img src="docs/expense-light.webp" alt="Expense: notifikasi bank masuk, pengeluaran tercatat" width="100%">
+</picture>
+
 # Expense
 
-[![Rilis terbaru](https://img.shields.io/github/v/release/faraajs/expense)](https://github.com/faraajs/expense/releases/latest)
-[![Source: MIT](https://img.shields.io/badge/source-MIT-green.svg)](LICENSE)
-[![Android 8+](https://img.shields.io/badge/Android-8%2B%20(API%2026)-blue.svg)](docs/BUILD-FROM-SOURCE.md)
-[![Android CI](https://github.com/faraajs/expense/actions/workflows/android.yml/badge.svg)](https://github.com/faraajs/expense/actions/workflows/android.yml)
+Notifikasi bank masuk, pengeluaran tercatat. Ledger-nya tersimpan di ponselmu.
+
+<p align="center">
+  <img src="docs/layar-ringkasan.webp" alt="Layar utama Expense: pengeluaran, pemasukan, dan budget bulan ini" width="32%">
+  <img src="docs/layar-anggaran.webp" alt="Layar budget Expense" width="32%">
+  <img src="docs/layar-gelap.webp" alt="Layar utama Expense dalam tema gelap" width="32%">
+</p>
+
+Semua layar memakai data contoh.
 
 ## Unduh APK
 
@@ -12,6 +22,11 @@
 [Halaman rilis 0.4.2](https://github.com/faraajs/expense/releases/tag/v0.4.2) · [Rilis terbaru](https://github.com/faraajs/expense/releases/latest)
 
 [Unduh source 0.4.2 (tar.gz)](https://github.com/faraajs/expense/releases/download/v0.4.2/expense-v0.4.2-source.tar.gz) · [Checksum SHA-256](https://github.com/faraajs/expense/releases/download/v0.4.2/SHA256SUMS.txt)
+
+[![Rilis terbaru](https://img.shields.io/github/v/release/faraajs/expense)](https://github.com/faraajs/expense/releases/latest)
+[![Source: MIT](https://img.shields.io/badge/source-MIT-green.svg)](LICENSE)
+[![Android 8+](https://img.shields.io/badge/Android-8%2B%20(API%2026)-blue.svg)](docs/BUILD-FROM-SOURCE.md)
+[![Android CI](https://github.com/faraajs/expense/actions/workflows/android.yml/badge.svg)](https://github.com/faraajs/expense/actions/workflows/android.yml)
 
 Expense adalah pencatat pemasukan/pengeluaran Android dengan parser notifikasi bank dan dompet digital. Ini publikasi **aplikasi Expense asli**, bukan UI Lab. Android 8.0 / API 26 atau lebih baru diperlukan.
 
